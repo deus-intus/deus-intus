@@ -11,28 +11,24 @@
 
 ---
 
-## 🏛️ Open-Source Sovereign Engineering Repositories (Pure Python 3 • Zero Dependencies)
+## 🏛️ Open-Source Sovereign Engineering Repositories (MIT • Pure Python 3 • Zero Dependencies)
 
 Every repository below runs out-of-the-box with standard Python 3.9+ (`0` external `pip` packages) and emits cryptographic `SHA-256` verification receipts:
 
 | Repository | Plain-English Purpose | Formal / Statutory Principle |
 | :--- | :--- | :--- |
-| **[`deus-3way-reconciler`](https://github.com/deus-intus/deus-3way-reconciler)** | Deterministic multi-source state reconciliation (`[I]==[S]==[C]`) preventing unauthorized invoice payment or database mutation. | IPS Invariant 3-Way Match (`#DI-3WAY-001`) |
-| **[`deus-kalman-demand-filter`](https://github.com/deus-intus/deus-kalman-demand-filter)** | Discrete-event 1D Kalman state estimator filtering erratic inventory demand spikes and routing orders to optimal market venues. | Adaptive Kalman Gain $K_k = P / (P + R)$ |
-| **[`deus-minimum-representation-compressor`](https://github.com/deus-intus/deus-minimum-representation-compressor)** | Strips **94.22%** of bloated ERP/JSON token noise before calling AI—running **75.51% faster** at **100.0% task accuracy** *(scoped to structured record/interface selection)*. | $R^* = \arg\min_R C(R)$ s.t. $F(R) \ge F_{\text{req}}$ (`#DI-CMP-942`) |
+| **[`deus-inverted-quantum-lego`](https://github.com/deus-intus/deus-inverted-quantum-lego)** | **Inverted Quantum Pick-and-Mix Engine**: 120,000+ sparse micro-agents in ~15–20 MB RAM, $2^{40}$ Ising QUBO combinatorial solver (<0.5s), and external $S_1 > S_0$ Truth-Gate collapse at £0 cloud spend. | Superposition Bitmasks + Ising QUBO + $S_1 \succ S_0$ Collapse |
 | **[`deus-bounded-godel-gate`](https://github.com/deus-intus/deus-bounded-godel-gate)** | Solves the **Gödel Agent Self-Modification Paradox**. Allows AI workflows to improve in a sandbox while blocking any mutation of live safety, governance, or billing rules. | Tarski Meta-Hierarchy Separation $S_1 \succ S_0$ (`#DI-GODEL-C48`) |
-| **[`deus-uk-business-mcp`](https://github.com/deus-intus/deus-uk-business-mcp)** | Model Context Protocol (MCP) server for **Cursor** & **Claude Desktop**: exact HMRC UK VAT math, **3-Way PO Reconciliation (`[I]==[S]==[C]`)**, and **36-Month SaaS vs. Buyout ROI**. | HMRC VAT Notice 700 + IPS 3-Way Check (`#DI-3WAY-270`) |
+| **[`deus-minimum-representation-compressor`](https://github.com/deus-intus/deus-minimum-representation-compressor)** | Strips **94.22%** of bloated ERP/JSON token noise before calling AI—running **75.51% faster** at **100.0% task accuracy** *(scoped to structured record/interface selection)*. | $R^* = \arg\min_R C(R)$ s.t. $F(R) \ge F_{\text{req}}$ (`#DI-CMP-942`) |
 | **[`deus-cyber-essentials-uk-auditor`](https://github.com/deus-intus/deus-cyber-essentials-uk-auditor)** | Read-only 2-second **UK Cyber Essentials Technical Host Checker** (Boundary Firewall, Loopback AI Isolation, Non-Root Execution, Path-Traversal Guard). | UK Cyber Essentials 5 Technical Pillars (`#DI-CE-666`) |
-| **[`deus-pbft-consensus`](https://github.com/deus-intus/deus-pbft-consensus)** | Practical Byzantine Fault Tolerance (PBFT) state machine ensuring multi-agent consensus before mutating enterprise state. | Castro-Liskov PBFT $3f+1$ Quorum |
-| **[`deus-vectormesh`](https://github.com/deus-intus/deus-vectormesh)** | Local in-memory vector database built on Kademlia DHT routing with zero external dependencies. | XOR Metric Kademlia DHT Routing |
-| **[`deus-tap`](https://github.com/deus-intus/deus-tap)** | NFC digital business card and consent-based executive contact exchange PWA. | UK GDPR Consent-First Exchange |
+| **[`deus-vectormesh`](https://github.com/deus-intus/deus-vectormesh)** | Local in-memory vector database built on hash-partitioned Kademlia DHT routing with exact cosine-similarity top-k search and zero external dependencies. | XOR Metric Kademlia DHT Routing |
 
 ---
 
 ## 🔌 Works Natively With Your UK Business Stack in 48 Hours
 
-- **Native Business Software Bridges:** Microsoft 365 (Outlook, Excel, Teams, SharePoint), Xero, Sage, QuickBooks, HubSpot, Slack, Cursor, and UK Statutory Registries (Companies House, CQC, FCA, HMRC).
-- **100% Model-Agnostic:** Swap freely between Anthropic Claude, OpenAI GPT, Google Gemini, Mistral, or **100% offline local AI** (£0 token tax).
-- **Zero Per-Seat Licences:** 100% Perpetual Client Code Ownership via statutory Deed of Assignment under UK IP Law. Air-gapped on-premise execution with zero recurring SaaS tolls.
+- **Native Business Software Bridges:** Microsoft 365 (Outlook, Excel, Teams, SharePoint), Google Workspace, Xero, Sage, QuickBooks, HubSpot, Cursor, and UK Statutory Registries (Companies House, CQC, FCA, HMRC).
+- **100% Model-Agnostic:** Swap freely between Anthropic Claude, OpenAI GPT, Google Gemini, Mistral, or **100% local on-premise AI** (£0 token tax).
+- **Zero Per-Seat Licences:** 100% Perpetual Client Code Ownership via statutory Deed of Assignment under UK IP Law. Local-first on-premise execution with zero recurring SaaS tolls.
 
 🔗 **[Explore the Live Portal (`deusintus.co.uk`)](https://deusintus.co.uk)** • **[Configure Specification & Claim 1 of 50 Allocations (`deusintus.co.uk/intake`)](https://deusintus.co.uk/intake)** • **[Inspect Sovereign Pricing & Tiers (`deusintus.co.uk/private-access`)](https://deusintus.co.uk/private-access)** • **[Read the Compression & Gödel Thesis (`deusintus.co.uk/thesis`)](https://deusintus.co.uk/thesis)**
